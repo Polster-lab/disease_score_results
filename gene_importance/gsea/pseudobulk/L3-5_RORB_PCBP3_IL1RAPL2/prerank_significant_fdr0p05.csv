@@ -1,0 +1,2 @@
+Name,Term,ES,NES,NOM p-val,FDR q-val,FWER p-val,Tag %,Gene %,Lead_genes,cell_type,analysis
+prerank,GO_Biological_Process_2023__Cellular Response To Copper Ion (GO:0071280),0.7478783446788767,2.5844799906100726,0.022988505747126436,0.04895466327887351,0.019,9/13,11.02%,PRNP;HSF1;MT1F;SNCA;MT3;MT2A;DAXX;MT4;MT1X,L3-5_RORB_PCBP3_IL1RAPL2,pseudobulk

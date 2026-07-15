@@ -1,0 +1,2 @@
+Name,Term,ES,NES,NOM p-val,FDR q-val,FWER p-val,Tag %,Gene %,Lead_genes,cell_type,analysis
+prerank,Reactome_2022__Response To Metal Ions R-HSA-5660526,0.831284638033314,2.6963949096309574,0.0,0.006286333193342323,0.003,7/11,10.83%,SNCB;CSRP1;MT1E;MT3;MT1G;MT1F;MT2A,L6_FEZF2_SYT6_PTPRT,pseudobulk

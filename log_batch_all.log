@@ -1,0 +1,15 @@
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/scanpy/_utils/__init__.py:33: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead.
+  from anndata import __version__ as anndata_version
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/scanpy/__init__.py:24: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead.
+  if Version(anndata.__version__) >= Version("0.11.0rc2"):
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/scanpy/readwrite.py:16: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead.
+  if Version(anndata.__version__) >= Version("0.11.0rc2"):
+/mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/src/plot_diff_by_batch_all_celltypes.py:63: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed in 3.11. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap()`` or ``pyplot.get_cmap()`` instead.
+  cmap = cm.get_cmap("tab20", n_batches)
+Building subject -> batch mapping...
+  Batches with >= 5 subjects: 18
+  Scores rows after batch filter: 20372
+Total cell types to plot: 52
+
+Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/boxplot_diff_by_batch_all_celltypes.png
+Done.

@@ -1,0 +1,23 @@
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/scanpy/_utils/__init__.py:33: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead.
+  from anndata import __version__ as anndata_version
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/scanpy/__init__.py:24: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead.
+  if Version(anndata.__version__) >= Version("0.11.0rc2"):
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/scanpy/readwrite.py:16: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead.
+  if Version(anndata.__version__) >= Version("0.11.0rc2"):
+Building refined label from all h5ad files...
+  Total unique subjects: 427
+
+Refined label counts (subject level):
+refined_label
+False_other            242
+AD_with_Plaques         78
+NCI_with_No_Plaques     68
+AD_with_No_Plaques      22
+NCI_with_Plaques        17
+Name: count, dtype: int64
+
+Scores after merge: 20998 rows
+Total cell types to plot: 52
+
+Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/boxplot_diff_by_refined_label_all_celltypes.png
+Done.

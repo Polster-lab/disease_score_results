@@ -1,0 +1,83 @@
+/mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/src/subject_similarity_network.py:263: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed in 3.11. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap()`` or ``pyplot.get_cmap()`` instead.
+  cmap = cm.get_cmap("tab20", n_comms)
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/seaborn/matrix.py:560: UserWarning: Clustering large matrix with scipy. Installing `fastcluster` may give better performance.
+  warnings.warn(msg)
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/seaborn/matrix.py:560: UserWarning: Clustering large matrix with scipy. Installing `fastcluster` may give better performance.
+  warnings.warn(msg)
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/seaborn/matrix.py:560: UserWarning: Clustering large matrix with scipy. Installing `fastcluster` may give better performance.
+  warnings.warn(msg)
+/home/danish/miniconda3/envs/python_data_analysis/lib/python3.13/site-packages/seaborn/matrix.py:560: UserWarning: Clustering large matrix with scipy. Installing `fastcluster` may give better performance.
+  warnings.warn(msg)
+Subject x cell_type diff matrix: (427, 52)
+true_label counts (all subjects):
+true_label
+False                  281
+AD_with_Plaques         78
+NCI_with_No_Plaques     68
+Name: count, dtype: int64
+
+Subjects before filter: 427
+Coverage threshold: >= 42 of 52 cell types (80%)
+Subjects retained: 392
+true_label counts (retained subjects):
+true_label
+False                  259
+AD_with_Plaques         68
+NCI_with_No_Plaques     65
+Name: count, dtype: int64
+
+Filled 400 missing (subject, cell_type) diff values with per-cell-type medians
+
+Cosine similarity matrix: (392, 392), range [-0.949, 1.000]
+Pearson similarity matrix: (392, 392), range [-0.889, 1.000]
+
+Cosine vs Pearson agreement (upper triangle, n=76636 pairs): r=0.882, p=0.000e+00
+
+Top 5 most divergent subject pairs (cosine vs pearson):
+   subject_1    subject_2  cosine_sim  pearson_sim  abs_diff
+ROSMAP-73538 ROSMAP-90931    0.528567    -0.261668  0.790235
+ROSMAP-56463 ROSMAP-82525   -0.300307     0.460492  0.760800
+ROSMAP-42915 ROSMAP-56463    0.239331    -0.518303  0.757633
+ROSMAP-38931 ROSMAP-69399   -0.361192     0.386657  0.747849
+ROSMAP-61304 ROSMAP-72479   -0.512738     0.234362  0.747100
+
+G_cosine: 392 nodes, 3975 edges
+G_pearson: 392 nodes, 3686 edges
+
+Cosine graph: 5 communities, sizes: [68, 71, 82, 104, 67]
+Pearson graph: 6 communities, sizes: [44, 84, 88, 97, 47, 32]
+
+Community vs true_label (cosine):
+true_label        AD_with_Plaques  False  NCI_with_No_Plaques
+community_cosine                                             
+0                               9     45                   14
+1                              11     49                   11
+2                              22     55                    5
+3                              15     68                   21
+4                              11     42                   14
+
+Community vs true_label (pearson):
+true_label         AD_with_Plaques  False  NCI_with_No_Plaques
+community_pearson                                             
+0                               14     26                    4
+1                                9     58                   17
+2                               15     60                   13
+3                               12     70                   15
+4                               10     26                   11
+5                                8     19                    5
+
+ARI (community vs true_label, all 3 classes): cosine=0.001, pearson=0.015
+ARI (community vs true_label, AD vs NCI only, n=133): cosine=0.029, pearson=0.009
+
+Plotting networks...
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/subject_similarity_network_cosine_by_true_label.png
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/subject_similarity_network_cosine_by_community.png
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/subject_similarity_network_pearson_by_true_label.png
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/subject_similarity_network_pearson_by_community.png
+
+Plotting clustermaps...
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/subject_similarity_clustermap_cosine.png
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/subject_similarity_clustermap_pearson.png
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/community_composition_barplot_cosine.png
+
+Done.

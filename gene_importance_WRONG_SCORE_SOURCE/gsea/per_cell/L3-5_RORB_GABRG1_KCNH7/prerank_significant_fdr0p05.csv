@@ -1,0 +1,2 @@
+Name,Term,ES,NES,NOM p-val,FDR q-val,FWER p-val,Tag %,Gene %,Lead_genes,cell_type,analysis
+prerank,GO_Biological_Process_2023__Regulation Of Membrane Protein Ectodomain Proteolysis (GO:0051043),-0.7616831805616207,-2.042014916085433,0.0,0.018915354228090514,0.019,8/13,16.45%,TIMP3;NRDC;GPLD1;PTPN3;SNX9;ADAM9;SH3D19;ROCK1,L3-5_RORB_GABRG1_KCNH7,per_cell

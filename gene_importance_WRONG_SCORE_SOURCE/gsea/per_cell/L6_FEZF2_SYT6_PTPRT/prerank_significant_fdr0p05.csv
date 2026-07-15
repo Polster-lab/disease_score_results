@@ -1,0 +1,2 @@
+Name,Term,ES,NES,NOM p-val,FDR q-val,FWER p-val,Tag %,Gene %,Lead_genes,cell_type,analysis
+prerank,GO_Biological_Process_2023__Embryonic Skeletal System Development (GO:0048706),-0.8217982714420469,-1.9463068641644279,0.0,0.027725275141320272,0.028,7/12,10.38%,XYLT1;SULF1;DSCAML1;KIAA1217;OXSR1;SULF2;PCSK5,L6_FEZF2_SYT6_PTPRT,per_cell

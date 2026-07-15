@@ -1,0 +1,84 @@
+Loading per-cell results...
+  Cell types loaded: 52
+Loading pseudobulk results...
+  Cell types loaded: 52
+
+Plotting knee curves...
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/gene_importance/knee_curves_top10.png
+
+Plotting volcano plots (per-cell)...
+  Volcano plots saved for 10 cell types.
+
+Plotting volcano plots (pseudobulk)...
+  Pseudobulk volcano plots saved.
+
+Building cross-cell-type heatmaps...
+  per-cell analysis: 80 genes in heatmap
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/gene_importance/heatmap_top_genes_per_cell.png
+  pseudobulk analysis: 68 genes in heatmap
+  Saved: /mnt/12tb_dsk3/danish/disease_state/24_apr_disease_state/claude_prj/scores/rosmap_loso_analysis_clinical_pathological/gene_importance/heatmap_top_genes_pseudobulk.png
+
+Building summary CSVs...
+  Saved summary_top_genes_per_cell.csv (1040 rows)
+  Saved summary_top_genes_pseudobulk.csv (1040 rows)
+
+Computing per-cell vs pseudobulk gene overlap (Jaccard)...
+  Saved comparison_jaccard.csv
+               cell_type  n_per_cell_selected  n_pseudobulk_selected  n_overlap  jaccard
+       Micro_P2RY12_GLDN                   11                      2          1 0.083333
+        Oligo_MOG_OPALIN                 1156                      2          2 0.001730
+       Astro_AQP4_SLC1A2                  584                      3          3 0.005137
+           Oligo_MOG_GSN                   27                      4          3 0.107143
+    Micro_P2RY12_APBB1IP                   22                     11          5 0.178571
+           Oligo_MOG_FRY                    2                      2          1 0.333333
+   L5-6_FEZF2_NXPH2_CDH8                   13                     10         10 0.769231
+        Astro_GFAP_FABP7                    3                      2          1 0.250000
+     L6_FEZF2_SYT6_PTPRT                   13                      5          5 0.384615
+L3-5_RORB_PCBP3_IL1RAPL2                   12                      9          9 0.750000
+          InN_SST_STK32A                   13                      4          4 0.307692
+     InN_VIP_MEGF11_LHFP                   13                      4          2 0.133333
+ L2-3_CUX2_ACVR1C_THSD7A                 3066                     11         11 0.003588
+         Astro_AQP4_OSMR                   33                      2          1 0.029412
+       OPC_PDGFRA_PCDH15                   71                      2          2 0.028169
+  L3-5_RORB_GABRG1_PTPRO                   13                     13         12 0.857143
+         Astro_GFAP_AQP1                    2                      2          1 0.333333
+         InN_PVALB_PDE3A                    5                      3          1 0.142857
+     Macro_F13A1_COLEC12                   16                      7          4 0.210526
+          InN_LAMP5_BMP7                  201                      2          2 0.009950
+  L3-5_RORB_GABRG1_KCNH7                   19                      9          9 0.473684
+           InN_VIP_SCML4                   13                      8          8 0.615385
+  L2-3_CUX2_NTNG1_COL5A2                  305                      2          2 0.006557
+      InN_ADARB2_FAM19A1                   13                      4          4 0.307692
+      L6_FEZF2_SYT6_CDH9                   13                      9          9 0.692308
+          InN_LAMP5_RELN                    2                      2          0 0.000000
+          InN_VIP_CLSTN2                   14                     10         10 0.714286
+         InN_PVALB_ANOS1                   35                      2          1 0.027778
+     L3-5_RORB_MKX_SCN5A                    4                      3          1 0.166667
+  L3-5_RORB_PCBP3_LINGO2                   12                      9          9 0.750000
+          PC_P2RY14_GRM8                    5                      3          2 0.333333
+     L3-5_RORB_MKX_GALR1                   14                      7          7 0.500000
+   L2-3_CUX2_NTNG1_PLCH1                   13                      2          2 0.153846
+          InN_SST_THSD7B                    9                      2          0 0.000000
+           InN_VIP_EXPH5                   14                      9          9 0.642857
+           InN_SST_TRPC7                   13                     12         11 0.785714
+           InN_VIP_FREM2                    2                      2          1 0.333333
+        InN_VIP_HS3ST3B1                   23                      2          1 0.041667
+  L3-5_RORB_GABRG1_PLCH1                   13                      9          9 0.692308
+   L3-5_RORB_TNNT2_TSHZ2                   13                      9          9 0.692308
+       L3-5_RORB_MKX_DCC                   60                     10         10 0.166667
+     InN_LAMP5_LHX6_TAC1                   13                      2          2 0.153846
+    L6_OPRK1_THEMIS_RGS6                 1273                      3          3 0.002357
+     L2-4_CUX2_RORB_CLMN                  174                      2          2 0.011494
+           InN_SST_FREM1                   15                      3          3 0.200000
+        InN_PVALB_PIEZO2                    9                      2          0 0.000000
+    L3-5_RORB_MKX_GRIN3A                   94                      2          2 0.021277
+          InN_VIP_ADAM12                    6                      4          1 0.111111
+   L2-3_CUX2_NTNG1_PALMD                   60                      2          2 0.033333
+       Endo_CLDN5_SLC7A5                 2277                      3          3 0.001318
+           InN_SST_HTR2C                   10                      6          1 0.066667
+          InN_PVALB_HPSE                   18                      3          3 0.166667
+
+Appending Section 13 to analysis_report.md...
+  Section 13 appended to analysis_report.md
+
+Done.
